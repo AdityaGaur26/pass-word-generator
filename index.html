@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator UI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Generate a <span>random password</span></h1>
+
+      <p>Never use an insecure password again.</p>
+
+      <button class="btn" onclick="generatePassword()">
+        Generate passwords
+      </button>
+
+      <div class="passwords">
+        <input type="number" id="password-length" min="4" max="30" value="15" />
+        <div class="password"></div>
+        <div class="password"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
